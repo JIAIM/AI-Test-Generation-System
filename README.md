@@ -4,6 +4,7 @@
 Система дозволяє автоматично створювати тестові запитання на основі завантажених навчальних матеріалів у форматі PDF, DOCX або TXT.
 
 Основні можливості:
+
 Завантаження навчальних матеріалів (PDF, DOCX, TXT)
 Автоматична генерація тестових запитань
 Завантаження тестів у форматах PDF або DOCX
@@ -17,25 +18,33 @@ Frontend — створений на React (TypeScript). Забезпечує в
 Як запустити проєкт вручну:
 Клонувати репозиторії: git clone https://github.com/2025-TV-13/Romanin_AO.git
 Запустити бекенд:
-  cd quiz-back
-  python -m venv venv
-  venv\Scripts\activate         
-  pip install -r requirements.txt
-  uvicorn main:app --host 0.0.0.0 --port 10000  
+
+    cd quiz-back
+    python -m venv venv
+    venv\Scripts\activate         
+    pip install -r requirements.txt
+    uvicorn main:app --host 0.0.0.0 --port 10000  
   Після запуску бекенд буде доступний за адресою: http://localhost:10000
 Запустити фронтенд:
-  cd ../quiz-front
-  npm install
-  npm run dev
+
+    cd ../quiz-front
+    npm install
+    npm run dev
   Після запуску фронтенд буде доступний за адресою: http://localhost:4173
 
 Запуск за допомогою Docker:
-  docker pull romanin04/quiz-back
-  docker run -d -p 1000:10000 romanin04/quiz-back
-  docker pull romanin04/quiz-front
-  docker run -d -p 4173:4173 romanin04/quiz-front
+
+    docker pull romanin04/quiz-back
+  
+    docker run -d -p 1000:10000 romanin04/quiz-back
+  
+    docker pull romanin04/quiz-front
+  
+    docker run -d -p 4173:4173 romanin04/quiz-front
+  
 
 Структура проєкту:
+
   quiz-back:
   
     assets/ — шаблони та допоміжні файли
@@ -59,6 +68,7 @@ Frontend — створений на React (TypeScript). Забезпечує в
     
 
 Автор проєкту:
+  
   Романін Анатолій
   Email: romanin04@gmail.com
 
