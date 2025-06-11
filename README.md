@@ -19,8 +19,7 @@ Frontend — створений на React (TypeScript). Забезпечує в
 Запустити бекенд:
   cd quiz-back
   python -m venv venv
-  source venv/bin/activate       # для Linux/macOS
-  venv\Scripts\activate          # для Windows
+  venv\Scripts\activate         
   pip install -r requirements.txt
   uvicorn main:app --host 0.0.0.0 --port 10000  
   Після запуску бекенд буде доступний за адресою: http://localhost:10000
