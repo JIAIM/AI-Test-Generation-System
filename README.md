@@ -50,9 +50,13 @@ Frontend — створений на React (TypeScript). Забезпечує в
     
 
   quiz-front:
+  
     src/ — компоненти React
+    
     public/ — публічні ресурси
+    
     vite.config.ts — конфігурація фронтенду
+    
 
 Автор проєкту:
   Романін Анатолій
