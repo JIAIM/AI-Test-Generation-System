@@ -37,11 +37,17 @@ Frontend — створений на React (TypeScript). Забезпечує в
 
 Структура проєкту:
   quiz-back:
+  
     assets/ — шаблони та допоміжні файли
+    
     routes/ — маршрути FastAPI
+    
     services/ — бізнес-логіка
+    
     uploads/ — тимчасово збережені файли користувача
+    
     main.py — точка входу
+    
 
   quiz-front:
     src/ — компоненти React
