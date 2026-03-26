@@ -75,6 +75,6 @@ Frontend — створений на React (TypeScript). Забезпечує в
   
   Романін Анатолій
   
-  Email: romanin04@gmail.com
+  Email: romanin2004@gmail.com
 
 Розроблено в межах дипломної роботи з програмної інженерії, 2025 рік.
